@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I. The Right Metric — METAMORPHOSIS: From Teraflops to Gigawatts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,400;1,9..144,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="site-branding">
+    <p class="site-title"><a href="index.html">METAMORPHOSIS</a></p>
+    <p class="site-description">From Teraflops to Gigawatts</p>
+  </div>
+  <nav class="main-navigation">
+    <ul>
+      <li><a href="index.html">Introduction</a></li>
+      <li class="current-menu-item"><a href="part-1.html">I. The Right Metric</a></li>
+      <li><a href="part-2.html">II. The Demand Is Pre-Sold</a></li>
+      <li><a href="part-3.html">III. Why the Market Cannot See It</a></li>
+      <li><a href="part-4.html">IV. The Casualties, and the Rebuttals</a></li>
+      <li><a href="part-5.html">V. What the World Looks Like If This Is Right</a></li>
+      <li><a href="works-cited.html">Works Cited</a></li>
+      <li><a href="metamorphosis.pdf">Full essay as PDF</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="site-main">
+  <article>
+    <header class="entry-header">
+      <p class="part-label">Part I</p>
+      <h1 class="entry-title">The Right Metric</h1>
+      <p class="byline">Martin Chang &middot; July 2026</p>
+    </header>
+
+    <div class="entry-content">
+      <p class="opener">Okay, beginning with the dollar. Aggregate capital expenditure across the four largest cloud providers was roughly US$226 billion in 2024.<sup class="fn"><a href="#fn13" id="ref13">13</a></sup> Then US$410 billion in 2025.<sup class="fn"><a href="#fn14" id="ref14">14</a></sup> And now US$700 billion is guided in 2026. So take the ratio: the number compounds roughly at 1.7-1.8x per year, across three years and four firms that would prefer to spend less than each other.<sup class="fn"><a href="#fn15" id="ref15">15</a></sup> For 2027, sell-side projections already exceed US$1 trillion, which isn&rsquo;t a bold forecast.<sup class="fn"><a href="#fn16" id="ref16">16</a></sup> Why? There isn&rsquo;t a reason to bend that line. Now play it forward further and the annual figures start looking absurd: Goldman Sachs&rsquo;s baseline of US$7.6 trillion in cumulative investment across compute, data centers, and power between 2026 and 2031 already factors in growth rate deceleration.<sup class="fn"><a href="#fn17" id="ref17">17</a></sup> No one modelling this line believes that it can run at 1.8x forever. If you plot these on a graph, you&rsquo;ll find yourself looking at something like a straight line.</p>
+
+      <p>Let&rsquo;s talk about the demand that reflects this cumulative investment. A primary driver is that capacity is being monetized as quickly as it&rsquo;s being built, and that demand exceeds supply. In 2025, AWS added 3.9 GW of power capacity, expects to double that power capacity by the end of 2027, and is monetizing that capacity as fast as it is being installed whilst continuing to face capacity constraints that yield unserved demand (For scale: 7.8 GW of installed data center power capacity is enough to power the peak demand of Singapore, depending on usage assumptions).<sup class="fn"><a href="#fn18" id="ref18">18</a></sup> Microsoft has energized nearly 1 GW in a single quarter and as of April 2026, we have Microsoft spending nearly US$200 billion in one year on aggressive expansion of their data centers and they still expect capacity to remain constrained at least through mid-2026, even as they bring GPU, CPU, and storage capacity online quicker.<sup class="fn"><a href="#fn19" id="ref19">19</a></sup> And then there&rsquo;s Oracle, which is late to the game and is compensating with one of the most aggressive balance sheet campaigns in corporate history. Issuing debt, diluting shareholders, just to fund its transition to become a cloud infrastructure company.<sup class="fn"><a href="#fn20" id="ref20">20</a></sup> Whether Oracle wins is besides the point. The point is that we have a fifty-year-old software company that is leveraging its balance sheets just to build data centers, giving you a rough idea of the demand on the other side (I will go into what the credit market thinks further down in this essay). Finally, we have neoclouds whose businesses have grown rapidly because hyperscalers cannot meet all GPU demand. CoreWeave, a company that barely existed five years ago, holds 3.5 GW under contract.<sup class="fn"><a href="#fn21" id="ref21">21</a></sup></p>
+
+      <p>Now, back to that straight line I mentioned earlier, the dollar line isn&rsquo;t going to run forever. If you extrapolate at 1.7-1.8x annual growth, you will eat the combined capex of the entire S&amp;P 500 within a few years, and it isn&rsquo;t difficult for anyone with a calculator to piece that together.<sup class="fn"><a href="#fn22" id="ref22">22</a></sup> Lines like this don&rsquo;t break on financing. Money is relatively flexible in the sense that banks can always expand lending, bond markets can absorb an enormous amount of issuance, private equity and sovereign wealth funds can always supply capital, and the reasons can go on. Lines like this break on physics: land, transformers, and grid interconnection. Hence, using the dollar going forward will be the wrong unit of account. Let&rsquo;s swap over to the watt now.</p>
+
+      <p>The infrastructure buildout has three tiers that are occasionally conflated and should not be. There is aspirational capacity, contracted capacity, and active energized capacity. Aspirational capacity is announced infrastructure plans and multi-year ambitions, which is where the press releases live. Contracted capacity reflects gigawatts attached to signatures, binding commitments such as power purchase agreements, take-or-pay compute contracts, and project financing already drawn. Finally, we have active energized capacity, essentially what is already physically drawing power into compute and generating revenue today.<sup class="fn"><a href="#fn23" id="ref23">23</a></sup> The market knows how to judge the first tier, and completely ignore the second. The evidence in this essay revolves around contracted and active energized capacity.</p>
+
+      <p>Starting with energized capacity, as I mentioned above, Amazon added 3.9 GW of power capacity in 2025, roughly the output of three to four nuclear reactors, brought online in just one singular year by one company, and expects to double its total capacity by 2027.<sup class="fn"><a href="#fn24" id="ref24">24</a></sup> Microsoft stood up more than 2 GW of capacity in 2025, added a further 1 GW in only the first quarter of 2026, and is on track to double its overall footprint over the next two years.<sup class="fn"><a href="#fn25" id="ref25">25</a></sup> Contracted capacity is being accumulated in chunks that would have been national news a decade ago. CoreWeave and Nebius both have roughly 3.5 GW under contract.<sup class="fn"><a href="#fn26" id="ref26">26</a></sup> Playing this forward, you get a buildout that stops looking like a corporate spending program and starts looking more like the electrification of a mid-sized industrial country.</p>
+
+      <p>If the extrapolation sounds unserious or if there is any doubt regarding the contracted and energized capacity, just take a look at what the infrastructure builders are doing with their own money: buying the watts in dollars with irreversible, decade-scale commitments. Microsoft recently signed a twenty-year agreement with Constellation Energy to restart Three Mile Island.<sup class="fn"><a href="#fn27" id="ref27">27</a></sup> Amazon secured up to 1.2 GW of carbon-free energy directly from the Comanche Peak Nuclear Power Plant and is building &ldquo;Project Spectrum,&rdquo; which is a US$5 billion data center on adjacent land.<sup class="fn"><a href="#fn28" id="ref28">28</a></sup> Meta agreed to a 20-year Power Purchase Agreement with Vistra (PPA) for 2.609 GW of carbon-free energy from its Perry, Davis-Besse, and Beaver Valley nuclear plants.<sup class="fn"><a href="#fn29" id="ref29">29</a></sup> Alphabet couldn&rsquo;t seem to find a sufficient power contract, so it simply bought the power developer: Intersect Power for US$4.75 billion.<sup class="fn"><a href="#fn30" id="ref30">30</a></sup> I hope this clears some doubt with regards to how seriously the infrastructure players are treating power capacity. You don&rsquo;t simply recommission an entire nuclear plant to serve a trend you expect to break.</p>
+
+      <p>One more measurement, because it helps to quantify the transformation that this essay is named for. Capital intensity, which is capex as a share of revenue, ran near 10% for these firms across the software era.<sup class="fn"><a href="#fn31" id="ref31">31</a></sup> The entire asset-light business model rested on that number staying small, and dominating through intangible assets like software, network, and brand power. Now, this number runs between 45-57%.<sup class="fn"><a href="#fn32" id="ref32">32</a></sup> For calibration, that is not the profile of a software buildout; that is the profile of an intense utility buildout: railroads in the 1880s, a telecom in the fiber buildout, or an electric utility company during a major generation and grid expansion. Income statements are starting to register it. For example, Alphabet&rsquo;s depreciation expense rose 38% from US$15.3 billion to US$21.1 billion in a single year.<sup class="fn"><a href="#fn33" id="ref33">33</a></sup><sup class="fn"><a href="#fn34" id="ref34">34</a></sup> Its depreciation is simply past capex arriving on the income statement with a delay. The metamorphosis in the title is not a metaphor; it&rsquo;s real, and it&rsquo;s visible in the filings to anyone reading the right numbers in the right units. These software and technology companies with their traditionally asset-light roots are pivoting away from that and into asset-heavy utility and infrastructure companies.</p>
+
+      <p>All this information that I&rsquo;ve provided is disclosed figures, public contracts, and the markets have seen every number in this section. They see the capex line and see that spending must revert. It&rsquo;s not a cost curve; it&rsquo;s a supply curve that is chasing a demand curve that it has not once even caught.</p>
+
+      <nav class="series-nav">
+        <div class="slot prev">
+          <span class="label">Previous</span>
+          <a href="index.html">&larr; Introduction</a>
+        </div>
+        <div class="slot next">
+          <span class="label">Next in series</span>
+          <a href="part-2.html">II. The Demand Is Pre-Sold &rarr;</a>
+        </div>
+      </nav>
+
+      <div class="spacer-30"></div>
+
+      <hr class="separator wide">
+
+      <div class="footnotes">
+        <p class="footnotes-label">Notes</p>
+        <ol start="13">
+          <li id="fn13">2024 company filings: Amazon US$77.7bn, Microsoft approximately US$55.7bn on a calendar basis, Alphabet US$52.5bn, Meta US$39.2bn &asymp; US$225bn. The Belfer Center puts the same aggregate at over US$200 billion, a 62% year-over-year increase from 2023. <a href="https://www.belfercenter.org/research-analysis/ai-data-centers-us-electric-grid">belfercenter.org</a> <a href="#ref13">&#8617;</a></li>
+          <li id="fn14">See the preceding note for the component arithmetic (approximately US$413bn). <a href="#ref14">&#8617;</a></li>
+          <li id="fn15">410 &divide; 226 = 1.81; 700 &divide; 410 = 1.71. <a href="#ref15">&#8617;</a></li>
+          <li id="fn16">Morgan Stanley&rsquo;s Ben Reitz put 2027 hyperscaler capital expenditure at approximately US$1.1 trillion, having raised the 2026 figure to US$805 billion, and noted that US$1.1 trillion would match the combined capex of every non-technology company in the S&amp;P 500. Goldman Sachs&rsquo; Ryan Hammond observed that consensus implies US$920 billion in 2027 and argued the base case is nearer US$1.1 trillion, with a bull case of US$1.4 trillion; Goldman&rsquo;s tracked series shows roughly US$1,018 billion for 2027E. <a href="https://finance.yahoo.com/sectors/technology/articles/goldman-says-consensus-2027-hyperscaler-140152065.html">finance.yahoo.com</a> <a href="#ref16">&#8617;</a></li>
+          <li id="fn17">Goldman Sachs Global Institute, &ldquo;Tracking Trillions: The Assumptions Shaping the Scale of the AI Build-Out.&rdquo; The baseline model projects approximately US$7.6 trillion of capital between 2026 and 2031 across compute, data centers and power, with annual spend rising from US$765 billion in 2026 to US$1.6 trillion in 2031. Disclosed assumptions include a 1.2 PUE, US$15 million per MW for data centers and US$2,500 per kW for new power. <a href="https://www.goldmansachs.com/insights/articles/tracking-trillions-the-assumptions-shaping-scale-of-the-ai-build-out">goldmansachs.com</a> <a href="#ref17">&#8617;</a></li>
+          <li id="fn18"><a href="https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2025-letter-to-shareholders">aboutamazon.com</a>; Author&rsquo;s calculation. AWS&rsquo;s disclosed 3.9 GW of 2025 additions, doubled per company guidance, implies ~7.8 GW of installed data center power capacity by end-2027. Singapore&rsquo;s peak system electricity demand is approximately 7.5&ndash;8 GW (Energy Market Authority of Singapore, Singapore Energy Statistics &mdash; ema.gov.sg). The comparison is capacity-to-peak-demand: data centers run at high, near-continuous utilization, so on an energy (TWh) basis the fleet would consume more than a peak-demand comparison implies. The figure is illustrative of scale, not a claim of equivalence. <a href="#ref18">&#8617;</a></li>
+          <li id="fn19"><a href="https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q3">https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q3</a> <a href="#ref19">&#8617;</a></li>
+          <li id="fn20">Oracle raised US$43 billion of debt and US$5 billion of equity in fiscal 2026, with a further approximately US$40 billion planned for fiscal 2027 including a US$20 billion at-the-market equity programme. Total debt has passed US$125 billion, and S&amp;P cut Oracle to BBB&ndash; in July 2026. Oracle, Q4 and fiscal year 2026 results, 10 June 2026. <a href="https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Record-Q4-and-FY-2026-Results-Driven-by-Cloud-Infrastructure--Cloud-Applications/default.aspx">investor.oracle.com</a> <a href="#ref20">&#8617;</a></li>
+          <li id="fn21">CoreWeave, Q1 2026 results, 7 May 2026: over 3.5 GW of contracted power and over 1 GW of active power. <a href="https://www.cnbc.com/2026/05/07/coreweave-crwv-q1-earnings-report-2026.html">cnbc.com</a> <a href="#ref21">&#8617;</a></li>
+          <li id="fn22">Morgan Stanley made the same observation from the other direction: a US$1.1 trillion 2027 hyperscaler figure would equal the combined capital expenditure of every non-technology company in the S&amp;P 500. <a href="#ref22">&#8617;</a></li>
+          <li id="fn23">The taxonomy is the author&rsquo;s, but it maps directly onto Nebius&rsquo;s own reporting convention, which distinguishes contracted power, connected power and active power. Nebius Group N.V., Q4 2025 shareholder letter, Form 6-K. <a href="https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-2.htm">sec.gov</a> <a href="#ref23">&#8617;</a></li>
+          <li id="fn24">A typical US nuclear reactor is roughly 1 GW of nameplate capacity (US Energy Information Administration), so 3.9 GW is three to four reactors&rsquo; worth of output. <a href="#ref24">&#8617;</a></li>
+          <li id="fn25">Microsoft added more than 2 GW across calendar 2025, roughly 1 GW in the December 2025 quarter and approximately another gigawatt in the March 2026 quarter, and has said it is on track to double its total data centre footprint within two years. Fiscal year 2026 second and third quarter earnings calls. <a href="#ref25">&#8617;</a></li>
+          <li id="fn26">CoreWeave, Q1 2026: over 3.5 GW contracted. Nebius Group N.V., Q1 2026 results, 13 May 2026: over 3.5 GW contracted, ahead of its prior 3 GW year-end target, with guidance raised to more than 4 GW by end-2026. <a href="https://nebius.com/newsroom/nebius-reports-first-quarter-2026-financial-results">nebius.com</a> <a href="#ref26">&#8617;</a></li>
+          <li id="fn27">Constellation Energy, 20 September 2024: a twenty-year power purchase agreement with Microsoft supporting the restart of Three Mile Island Unit 1 as the Crane Clean Energy Center, 835 MW. <a href="https://www.constellationenergy.com/newsroom/2024/Constellation-to-Launch-Crane-Clean-Energy-Center-Restoring-Jobs-and-Carbon-Free-Power-to-The-Grid.html">constellationenergy.com</a> <a href="#ref27">&#8617;</a></li>
+          <li id="fn28">Vistra disclosed approximately 3.8 GW of nuclear under long-term power purchase agreements, including 1,200 MW over twenty years with Amazon Web Services at Comanche Peak (Q4 2025 results and earnings call, February 2026). Project Spectrum is an approximately US$5 billion AWS campus on some 435 acres adjacent to the plant, up to eighteen two-storey buildings, with construction expected to begin in 2027. <a href="https://www.datacenterdynamics.com/en/news/amazon-looks-to-build-large-scale-data-center-campus-next-to-nuclear-plant-in-texas/">datacenterdynamics.com</a> <a href="#ref28">&#8617;</a></li>
+          <li id="fn29"><a href="https://investor.vistracorp.com/2026-01-09-Vistra-and-Meta-Announce-Agreements-to-Support-Nuclear-Plants-in-PJM-and-Add-New-Nuclear-Generation-to-the-Grid">investor.vistracorp.com</a> <a href="#ref29">&#8617;</a></li>
+          <li id="fn30"><a href="https://abc.xyz/investor/news/news-details/2025/Alphabet-Announces-Agreement-to-Acquire-Intersect-to-Advance-U-S--Energy-Innovation-2025-DVIuVDM9wW/default.aspx">abc.xyz</a> <a href="#ref30">&#8617;</a></li>
+          <li id="fn31">Software-era capital intensity, from company filings. Microsoft FY2015: US$5.9bn capex on US$93.6bn revenue = 6%. Alphabet 2015: US$9.9bn on US$75.0bn = 13%. Meta 2015: US$2.5bn on US$17.9bn = 14%. Mean &asymp; 11%. <a href="#ref31">&#8617;</a></li>
+          <li id="fn32">2026 guidance against trailing or current-year revenue. Microsoft: US$190bn &divide; approximately US$330bn CY2026E &asymp; 57%. Meta: US$125&ndash;135bn &divide; approximately US$235bn 2026E &asymp; 53&ndash;57%. Alphabet: US$180bn &divide; approximately US$400bn 2025 &asymp; 45%. Amazon sits well outside this band at roughly 28%, because the great majority of its revenue is retail rather than cloud. <a href="#ref32">&#8617;</a></li>
+          <li id="fn33">Anat Ashkenazi, Alphabet Q4 2025 earnings call, 4 February 2026: depreciation increased by nearly US$6 billion, or 38%, from US$15.3 billion in 2024 to US$21.1 billion in 2025. <a href="https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/default.aspx">abc.xyz</a> <a href="#ref33">&#8617;</a></li>
+          <li id="fn34"><a href="https://www.wsj.com/finance/stocks/big-tech-accounting-creates-a-blind-spot-in-the-ai-boom-e2d7d1eb">wsj.com</a> <a href="#ref34">&#8617;</a></li>
+        </ol>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <p>Metamorphosis &middot; Martin Chang &middot; 2026</p>
+</footer>
+
+</body>
+</html>

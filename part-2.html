@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>II. The Demand Is Pre-Sold — METAMORPHOSIS: From Teraflops to Gigawatts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,400;1,9..144,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="site-branding">
+    <p class="site-title"><a href="index.html">METAMORPHOSIS</a></p>
+    <p class="site-description">From Teraflops to Gigawatts</p>
+  </div>
+  <nav class="main-navigation">
+    <ul>
+      <li><a href="index.html">Introduction</a></li>
+      <li><a href="part-1.html">I. The Right Metric</a></li>
+      <li class="current-menu-item"><a href="part-2.html">II. The Demand Is Pre-Sold</a></li>
+      <li><a href="part-3.html">III. Why the Market Cannot See It</a></li>
+      <li><a href="part-4.html">IV. The Casualties, and the Rebuttals</a></li>
+      <li><a href="part-5.html">V. What the World Looks Like If This Is Right</a></li>
+      <li><a href="works-cited.html">Works Cited</a></li>
+      <li><a href="metamorphosis.pdf">Full essay as PDF</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="site-main">
+  <article>
+    <header class="entry-header">
+      <p class="part-label">Part II</p>
+      <h1 class="entry-title">The Demand Is Pre-Sold</h1>
+      <p class="byline">Martin Chang &middot; July 2026</p>
+    </header>
+
+    <div class="entry-content">
+      <p class="opener">What separates this buildout from other buildouts in the past doesn&rsquo;t come from size. It comes from capacity being bought before it even exists. And I&rsquo;ve compiled the evidence, stacked in order of contractual weight.</p>
+
+      <p><strong>Exhibit one: Oracle.</strong> Oracle has reached US$553 billion in RPO (Remaining Performance Obligations), up 325% year over year, which is revenue contractually committed but not yet delivered.<sup class="fn"><a href="#fn35" id="ref35">35</a></sup> For clarification, RPO is not a forecast, pipeline, or management aspiration. It&rsquo;s an accounting category governed by ASC606 reserved for signed contracts.<sup class="fn"><a href="#fn36" id="ref36">36</a></sup> Why I bring up Oracle&rsquo;s RPO is because there is half a trillion dollars of committed demand sitting on the books of a company that has yet to construct the buildings to serve it. The primary constraint disclosed in Oracle&rsquo;s filings is not sales but physical infrastructure constraints like concrete, transformers, and time.<sup class="fn"><a href="#fn37" id="ref37">37</a></sup></p>
+
+      <p><strong>Exhibit two: Microsoft.</strong> Microsoft has disclosed a backlog of roughly US$80 billion in Azure demand that it is currently unable to serve.<sup class="fn"><a href="#fn38" id="ref38">38</a></sup> Despite describing building at the quickest rate they&rsquo;ve ever built, Microsoft is being forced to take computing power away from their own internal products to preserve capacity for their paying cloud customers.<sup class="fn"><a href="#fn39" id="ref39">39</a></sup> Think about that for a bit. One of the most valuable companies on earth is rationing compute away from their own products that they have been selling for the past twenty years, because external customers have contracted more computing infrastructure than what currently exists today.</p>
+
+      <p><strong>Exhibit three: Amazon.</strong> AWS sits at a revenue run rate of about US$142 billion and consistently reports that its capacity is monetized as quickly as it&rsquo;s being built.<sup class="fn"><a href="#fn40" id="ref40">40</a></sup> The whopping 3.9 GW added in 2025 did not create any form of buffer for Amazon; it was all absorbed and used on arrival.</p>
+
+      <p><strong>Exhibit four: CoreWeave.</strong> The biggest neocloud reports a revenue backlog of US$99.4 billion against 3.5 contracted GW.<sup class="fn"><a href="#fn41" id="ref41">41</a></sup> I will go more in depth with CoreWeave&rsquo;s balance sheet later. But for now, know that their backlog is made of signed take-or-pay commitments from the largest technology companies in the world.<sup class="fn"><a href="#fn42" id="ref42">42</a></sup></p>
+
+      <p>There are softer signals that round out the exhibits. Meta, with a spending order of US$130 billion a year, reports that it frequently gets regular inbound offers for their computing power.<sup class="fn"><a href="#fn43" id="ref43">43</a></sup> Offers so frequent that it created enough pressure for Meta to launch its own external compute business within months.<sup class="fn"><a href="#fn44" id="ref44">44</a></sup> We also have evidence that requires no disclosure at all because it is structural. But the existence of neoclouds, like Nebius and CoreWeave, companies that rent GPU capacity at a premium, shouldn&rsquo;t even exist. In a market where hyperscaler supply met demand, these companies would not be as relevant as they are today. The existence of neoclouds reflects the fact that hyperscalers spending US$700 billion a year just isn&rsquo;t enough. The existence of the middleman is itself the demand signal.<sup class="fn"><a href="#fn45" id="ref45">45</a></sup></p>
+
+      <p>But a contract is only as good as the balance sheet behind it, and Oracle&rsquo;s half-a-trillion-dollar backlog is owed by a company that isn&rsquo;t even making a tenth of that in cumulative revenue.<sup class="fn"><a href="#fn46" id="ref46">46</a></sup> Calling that &ldquo;pre-sold&rdquo; is a bit of a stretch. A commitment from a buyer who cannot yet pay is speculative capacity disguised as contracted capacity. If the entire order book looked like that, I would not be writing this. This is just a piece of the picture. By using who stands behind these contracted commitments, I&rsquo;ve graded the demand into three tiers.</p>
+
+      <p>Starting from the first tier that doesn&rsquo;t announce itself as demand, hyperscalers are buying from themselves. Microsoft is rationing compute away from its own products. AWS is monetizing fresh capacity on arrival. This is demand in its purest form. No external counterparty, no customer default risk, and no question of whether the demand is real because the hyperscaler is self-aware of the capacity that it needs. The customer is the infrastructure owner. The second tier would be contracted demand to buyers who could clear the bill multiple times over: Meta being accountable for 21% of CoreWeave&rsquo;s backlog is a good example.<sup class="fn"><a href="#fn47" id="ref47">47</a></sup> Essentially, a promise from someone who keeps their promises. Finally, we have our venture-stage labs, OpenAI, which is the loudest of them, signing for capacity that reflects their ambition for tomorrow over what is actually possible today. A demand signal, but it shouldn&rsquo;t be confused with demand security like the hyperscalers I mentioned above. It reflects their ambition but not what they can actually pay.<sup class="fn"><a href="#fn48" id="ref48">48</a></sup></p>
+
+      <p>Therefore, the honest version of the argument is narrower than the headline claim: the buildout is pre-sold to the extent that the buyers are real. The problem with the market is not that they are pricing the third tier skeptically. They should. The real problem is that they price the self-funded and investment-grade majority of the demand at tier three discounts. Not a single person has rewarded these companies for trying to build the capacity they need.</p>
+
+      <p>Plot Part I&rsquo;s supply figure with this section&rsquo;s demand evidence on the same chart and you&rsquo;ll get a strange picture: the fastest capacity expansion in corporate history, building capacity flat out, constantly behind its order books. Every quarter the builders add reactors&rsquo; worth of power, every quarter their backlog grows faster. Just think about it for a second. As I said before, this is all publicly disclosed information. Everyone has seen this chart. Which begs the question this essay exists to answer: Why can&rsquo;t it read it?</p>
+
+      <nav class="series-nav">
+        <div class="slot prev">
+          <span class="label">Previous</span>
+          <a href="part-1.html">&larr; I. The Right Metric</a>
+        </div>
+        <div class="slot next">
+          <span class="label">Next in series</span>
+          <a href="part-3.html">III. Why the Market Cannot See It &rarr;</a>
+        </div>
+      </nav>
+
+      <div class="spacer-30"></div>
+
+      <hr class="separator wide">
+
+      <div class="footnotes">
+        <p class="footnotes-label">Notes</p>
+        <ol start="35">
+          <li id="fn35">Oracle, fiscal year 2026 third quarter results, 10 March 2026: remaining performance obligations of US$553 billion, up 325% year over year and up US$29 billion sequentially, with most of the increase attributable to large-scale AI contracts. <a href="https://www.oracle.com/news/announcement/q3fy26-earnings-release-2026-03-10/">oracle.com</a> <a href="#ref35">&#8617;</a></li>
+          <li id="fn36">ASC 606-10-50-13 requires entities to disclose the aggregate transaction price allocated to performance obligations that are unsatisfied or partially unsatisfied at the reporting date. It is a measure of contracted consideration, not of pipeline or forecast. <a href="#ref36">&#8617;</a></li>
+          <li id="fn37">Oracle&rsquo;s Q3 FY2026 disclosure notes that for most of the new AI contracts the required equipment is funded upfront through customer prepayments or supplied directly by the customer &mdash; the company&rsquo;s own framing of the constraint as build-out rather than sales or financing. <a href="#ref37">&#8617;</a></li>
+          <li id="fn38">Amy Hood, Microsoft fiscal year 2026 second quarter, 28 January 2026: roughly US$80 billion of Azure orders Microsoft cannot serve until new capacity comes online. Total commercial remaining performance obligations reached US$625 billion, up about 99% year over year, rising to US$627 billion at Q3. <a href="#ref38">&#8617;</a></li>
+          <li id="fn39">Hood, fiscal year 2026 second quarter call: Microsoft must balance meeting growing Azure demand against expanding first-party AI usage across M365 Copilot and GitHub Copilot, against increased allocations to research and development teams, and against replacement of end-of-life equipment. <a href="https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q2">microsoft.com</a> <a href="#ref39">&#8617;</a></li>
+          <li id="fn40">Andy Jassy, 2026 letter to shareholders, and the Q4 2025 earnings call: AWS reported 24% year-over-year growth on a US$142 billion revenue run rate, with capacity monetised as fast as it is installed and capacity constraints still yielding unserved demand. <a href="#ref40">&#8617;</a></li>
+          <li id="fn41">CoreWeave, Q1 2026, 7 May 2026: revenue backlog of US$99.4 billion, up nearly 50% sequentially and close to four times year over year; over 3.5 GW contracted and over 1 GW active. Remaining performance obligations rose to US$98.8 billion from US$14.7 billion a year earlier. <a href="#ref41">&#8617;</a></li>
+          <li id="fn42">Q1 2026 bookings exceeded US$40 billion, including a US$21 billion Meta agreement running to December 2032 and a new Anthropic relationship. Ten clients are now committed to at least US$1 billion each, and non-investment-grade AI customers fell to under 30% of backlog. Of the backlog, 36% is expected to be recognised within twenty-four months and 75% within four years. <a href="#ref42">&#8617;</a></li>
+          <li id="fn43">Mark Zuckerberg, Meta shareholder meeting, May 2026: outside companies approach Meta almost every week asking it either to stand up an API service or to sell them compute at a premium to what Meta paid for it. He added that no external deals had been struck because internal demand had absorbed the capacity. <a href="#ref43">&#8617;</a></li>
+          <li id="fn44">Zuckerberg announced Meta Compute as a top-level initiative on 12 January 2026, targeting tens of gigawatts this decade. Bloomberg reported on 1 July 2026 that Meta was building a cloud business to sell surplus capacity and model access externally; Meta shares rose approximately 8.8% while CoreWeave fell 10.8% and Nebius 12.4%. <a href="#ref44">&#8617;</a></li>
+          <li id="fn45">The structural point is visible in the contracts themselves: Nebius&rsquo;s US$17.3 billion supply agreement with Microsoft (September 2025) and US$27 billion agreement with Meta (March 2026), and CoreWeave&rsquo;s Microsoft, OpenAI, Meta and Anthropic book. These are hyperscalers renting third-party capacity. <a href="#ref45">&#8617;</a></li>
+          <li id="fn46">Oracle&rsquo;s fiscal year 2026 revenue was approximately US$69 billion (FY2025: US$57.4 billion; Q4 FY2026 revenue US$19.18 billion, up 21%), against fiscal year 2027 guidance of US$90 billion. Oracle Q4 FY2026 release, 10 June 2026. <a href="#ref46">&#8617;</a></li>
+          <li id="fn47">US$21 billion Meta commitment &divide; US$99.4 billion backlog = 21.1%. CoreWeave Q1 2026 disclosure and the April 2026 Meta agreement. <a href="#ref47">&#8617;</a></li>
+          <li id="fn48">OpenAI&rsquo;s disclosed compute commitments include approximately US$300 billion with Oracle, US$250 billion with Microsoft and US$38 billion with Amazon Web Services &mdash; more than half a trillion dollars against an approximately US$25 billion annualised revenue run rate. HSBC Global Investment Research, November 2025. <a href="#ref48">&#8617;</a></li>
+        </ol>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <p>Metamorphosis &middot; Martin Chang &middot; 2026</p>
+</footer>
+
+</body>
+</html>
